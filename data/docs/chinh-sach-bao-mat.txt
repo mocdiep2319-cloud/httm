@@ -1,0 +1,19 @@
+CHÍNH SÁCH BẢO MẬT THÔNG TIN - CÔNG TY NOVATECH (GIẢ ĐỊNH)
+
+1. Mật khẩu
+Mật khẩu tài khoản công ty phải có tối thiểu 12 ký tự, bao gồm chữ hoa, chữ thường, chữ số và ký tự đặc biệt. Mật khẩu phải được thay đổi 90 ngày một lần và không được trùng với 5 mật khẩu gần nhất. Tài khoản sẽ bị khóa tạm thời sau 5 lần đăng nhập sai liên tiếp.
+
+2. Xác thực đa yếu tố
+Xác thực đa yếu tố (MFA) là bắt buộc đối với email công ty, VPN và các hệ thống quản trị.
+
+3. Phân loại dữ liệu
+Dữ liệu của công ty được phân thành 4 mức: Công khai, Nội bộ, Mật và Tuyệt mật. Dữ liệu mức Mật và Tuyệt mật phải được mã hóa khi lưu trữ và khi truyền đi, không được gửi qua email cá nhân hoặc sao chép vào USB chưa mã hóa.
+
+4. Thiết bị làm việc
+Máy tính phải tự động khóa màn hình sau 5 phút không sử dụng. Ổ cứng máy tính xách tay phải được mã hóa bằng BitLocker. Nhân viên chỉ được cài đặt phần mềm nằm trong danh mục đã được phòng Công nghệ thông tin phê duyệt; phần mềm khác phải gửi yêu cầu qua hệ thống IT Helpdesk.
+
+5. Báo cáo sự cố
+Khi phát hiện sự cố an toàn thông tin, nhân viên phải báo cáo cho phòng Công nghệ thông tin trong vòng 24 giờ. Riêng sự cố làm lộ dữ liệu mức Mật hoặc Tuyệt mật phải báo cáo ngay trong vòng 1 giờ kể từ khi phát hiện.
+
+6. Xử lý vi phạm
+Nhân viên vi phạm chính sách này sẽ bị xử lý kỷ luật theo Nội quy lao động của công ty.

@@ -1,0 +1,10 @@
+﻿embedding,llm,hit_rate,context_precision,context_recall,faithfulness,answer_relevancy,time,so_cau
+bge-m3,gemini,1.0,0.929,1.0,0.943,0.952,2.736,14
+bge-m3,gemma-26b-moe,1.0,0.929,1.0,1.0,0.936,19.529,14
+bge-m3,gemma-31b,1.0,0.929,1.0,0.943,0.939,71.636,14
+gemini-embedding,gemini,1.0,0.964,1.0,1.0,0.948,3.155,14
+gemini-embedding,gemma-26b-moe,1.0,0.964,1.0,0.907,0.939,12.942,14
+gemini-embedding,gemma-31b,1.0,0.964,1.0,0.943,0.935,55.854,14
+phobert,gemini,1.0,0.917,1.0,1.0,0.952,1.471,14
+phobert,gemma-26b-moe,1.0,0.917,1.0,1.0,0.927,8.289,14
+phobert,gemma-31b,1.0,0.917,1.0,0.9,0.957,77.62,8

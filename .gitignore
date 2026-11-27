@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.cache/
+chroma_db/
+node_modules/
+~$*
+*.bak_*
+
+# Repo public: không đẩy các file chứa MSSV, họ tên sinh viên
+danh sách sv.csv
+bao-cao/
+scripts/tao_slide.js

@@ -1,0 +1,13 @@
+.env
+.venv/
+.git/
+.cache/
+chroma_db/
+results/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# tài liệu môn học, không cần trong image
+Project_*
+đề bài.txt
+danh sách sv.csv

@@ -1,0 +1,72 @@
+[
+  {
+    "question": "Giờ làm việc chính thức của công ty là khi nào?",
+    "ground_truth": "Từ thứ Hai đến thứ Sáu, từ 8 giờ 30 đến 17 giờ 30, nghỉ trưa từ 12 giờ 00 đến 13 giờ 00.",
+    "source": "so-tay-nhan-vien.docx"
+  },
+  {
+    "question": "Nhân viên chính thức có bao nhiêu ngày phép năm?",
+    "ground_truth": "Nhân viên chính thức có 12 ngày phép năm, cứ đủ 5 năm làm việc thì được cộng thêm 1 ngày phép.",
+    "source": "so-tay-nhan-vien.docx"
+  },
+  {
+    "question": "Ngày phép chưa dùng hết có được chuyển sang năm sau không?",
+    "ground_truth": "Được chuyển sang năm sau tối đa 5 ngày và phải sử dụng hết trước ngày 31 tháng 3 của năm sau.",
+    "source": "so-tay-nhan-vien.docx"
+  },
+  {
+    "question": "Muốn nghỉ phép 4 ngày thì phải đăng ký trước bao lâu?",
+    "ground_truth": "Nghỉ từ 3 ngày trở lên phải đăng ký trên NovaHR trước ít nhất 3 ngày làm việc và được quản lý trực tiếp phê duyệt.",
+    "source": "so-tay-nhan-vien.docx"
+  },
+  {
+    "question": "Mỗi tuần được làm việc từ xa tối đa mấy ngày?",
+    "ground_truth": "Nhân viên đã hết thử việc được làm việc từ xa tối đa 2 ngày mỗi tuần, đăng ký trên NovaHR trước 17 giờ ngày làm việc liền trước và được quản lý phê duyệt.",
+    "source": "so-tay-nhan-vien.docx"
+  },
+  {
+    "question": "Công ty trả lương vào ngày nào?",
+    "ground_truth": "Lương được trả vào ngày 5 hằng tháng bằng chuyển khoản; nếu trùng ngày nghỉ thì trả vào ngày làm việc liền trước.",
+    "source": "so-tay-nhan-vien.docx"
+  },
+  {
+    "question": "Ngân sách đào tạo mỗi năm của một nhân viên là bao nhiêu?",
+    "ground_truth": "Mỗi nhân viên có ngân sách đào tạo 10 triệu đồng mỗi năm.",
+    "source": "so-tay-nhan-vien.docx"
+  },
+  {
+    "question": "Phụ cấp lưu trú khi đi công tác trong nước là bao nhiêu?",
+    "ground_truth": "Phụ cấp lưu trú khi công tác trong nước là 300.000 đồng mỗi ngày.",
+    "source": "quy-dinh-cong-tac-phi.pdf"
+  },
+  {
+    "question": "Tiền phòng khách sạn tối đa khi công tác ở Thành phố Hồ Chí Minh là bao nhiêu?",
+    "ground_truth": "Tối đa 1.200.000 đồng mỗi đêm tại Hà Nội và Thành phố Hồ Chí Minh.",
+    "source": "quy-dinh-cong-tac-phi.pdf"
+  },
+  {
+    "question": "Được tạm ứng tối đa bao nhiêu phần trăm chi phí công tác?",
+    "ground_truth": "Được tạm ứng tối đa 80% dự toán chi phí, đề nghị tạm ứng gửi phòng Kế toán trước ngày đi ít nhất 3 ngày làm việc.",
+    "source": "quy-dinh-cong-tac-phi.pdf"
+  },
+  {
+    "question": "Sau khi đi công tác về phải quyết toán trong thời hạn bao lâu?",
+    "ground_truth": "Trong vòng 7 ngày làm việc kể từ ngày kết thúc chuyến công tác; quá hạn thì khoản tạm ứng chưa quyết toán bị trừ vào lương kỳ kế tiếp.",
+    "source": "quy-dinh-cong-tac-phi.pdf"
+  },
+  {
+    "question": "Mật khẩu tài khoản công ty phải đáp ứng những yêu cầu gì?",
+    "ground_truth": "Tối thiểu 12 ký tự gồm chữ hoa, chữ thường, chữ số và ký tự đặc biệt; đổi 90 ngày một lần và không trùng 5 mật khẩu gần nhất.",
+    "source": "chinh-sach-bao-mat.txt"
+  },
+  {
+    "question": "Dữ liệu của công ty được phân loại thành những mức nào?",
+    "ground_truth": "Bốn mức: Công khai, Nội bộ, Mật và Tuyệt mật.",
+    "source": "chinh-sach-bao-mat.txt"
+  },
+  {
+    "question": "Phát hiện sự cố lộ dữ liệu mật thì phải báo cáo trong bao lâu?",
+    "ground_truth": "Sự cố làm lộ dữ liệu mức Mật hoặc Tuyệt mật phải báo cáo cho phòng Công nghệ thông tin ngay trong vòng 1 giờ kể từ khi phát hiện.",
+    "source": "chinh-sach-bao-mat.txt"
+  }
+]

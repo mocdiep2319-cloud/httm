@@ -1,0 +1,16 @@
+# Chạy: docker compose up -d --build   rồi mở http://localhost:8501
+services:
+  app:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env          # chứa GOOGLE_API_KEY (hoặc API_GEMINI)
+        required: false
+    volumes:
+      - ./data:/app/data                # tài liệu nội bộ
+      - ./chroma_db:/app/chroma_db      # chỉ mục vector
+      - hf_cache:/app/.cache            # model BGE-M3, PhoBERT đã tải
+
+volumes:
+  hf_cache:
